@@ -260,6 +260,7 @@ nav a {
   margin-top: 28px;
 }
 
+/* FLOWERS */
 .flower {
   position: absolute;
   font-size: 34px;
@@ -355,50 +356,48 @@ section {
   line-height: 2.1;
 }
 
+/* CONTACT BUTTONS */
 .contact {
   background: var(--teal);
   color: var(--cream);
 }
 
-.contact a {
-  .contact a {
+.contact p {
+  font: 12px Arial, sans-serif;
+  line-height: 1.8;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.contact .social-links a {
   display: inline-block;
   color: var(--teal) !important;
   background: var(--cream);
-  padding: 14px 27px;
-  margin-top: 24px;
+  padding: 14px 22px;
+  margin: 0;
   text-decoration: none;
-  font-family: Arial, sans-serif;
+  font-family: Arial, sans-serif !important;
   font-size: 10px !important;
-  letter-spacing: 3px;
   font-weight: normal;
-  visibility: visible;
-  opacity: 1;
+  letter-spacing: 2px !important;
+  line-height: 1.5;
+  text-align: center;
+  visibility: visible !important;
+  opacity: 1 !important;
+  min-width: 115px;
+  position: relative;
+  z-index: 2;
 }
 
-/* SOCIAL MEDIA BUTTONS */
-.social-links {
-  margin-top: 18px;
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.social-links a {
-  display: inline-block;
-  color: var(--cream);
-  border: 1px solid var(--cream);
-  padding: 13px 20px;
-  text-decoration: none;
-  font: 10px Arial, sans-serif;
-  letter-spacing: 2px;
-  transition: .3s;
-}
-
-.social-links a:hover {
-  background: var(--cream);
-  color: var(--teal);
+.contact .social-links a:hover {
+  background: var(--pink);
 }
 
 footer {
@@ -413,6 +412,15 @@ footer {
   nav { gap: 16px; }
   .hero { min-height: 410px; }
   section { padding: 55px 16px; }
+
+  .social-links {
+    gap: 10px;
+  }
+
+  .contact .social-links a {
+    min-width: 105px;
+    padding: 13px 16px;
+  }
 }
 </style>
 </head>
@@ -514,10 +522,11 @@ footer {
   <h2 class="section-title">Let's Connect</h2>
   <p>For orders and enquiries, get in touch with us.</p>
 
-  <a href="https://wa.me/923165492524?text=Hi%20FAUSE%2C%20I%20want%20to%20place%20an%20order.">WHATSAPP US</a>
-
   <div class="social-links">
+    <a href="https://wa.me/923165492524?text=Hi%20FAUSE%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">WHATSAPP US</a>
+
     <a href="https://www.instagram.com/fause.fu/" target="_blank" rel="noopener">INSTAGRAM</a>
+
     <a href="https://www.tiktok.com/@fause.zz" target="_blank" rel="noopener">TIKTOK</a>
   </div>
 </section>
