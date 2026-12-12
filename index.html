@@ -4,163 +4,504 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FAUSE | Luxury Nail Supplies</title>
-<meta name="description" content="Discover premium nail supplies, nail art essentials and beauty products at FAUSE.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<title>FAUSE | Nail & Beauty Supplies</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;color:#38252d;background:#fffafa}
-a{text-decoration:none;color:inherit}
-.announcement{background:#39252e;color:white;text-align:center;padding:10px;font-size:11px;letter-spacing:2px}
-header{padding:20px 7%;display:flex;align-items:center;justify-content:space-between;background:#fffafa;position:sticky;top:0;z-index:10;border-bottom:1px solid #f5e5e9}
-.logo{font-family:'Playfair Display',serif;font-size:30px;letter-spacing:5px;font-weight:bold}
-nav{display:flex;gap:28px;font-size:13px}
-nav a:hover{color:#c16e89}
-.hero{min-height:590px;display:flex;align-items:center;padding:70px 9%;background:linear-gradient(110deg,#f7e1e7,#fff5f5 65%,#efd0d9);position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;width:400px;height:400px;border:1px solid #fff;border-radius:50%;right:-100px;top:60px;opacity:.7}
-.hero-content{max-width:560px;z-index:1;animation:rise 1s ease}
-.eyebrow{font-size:11px;letter-spacing:4px;color:#a45d75;font-weight:bold;margin-bottom:20px}
-h1{font-family:'Playfair Display',serif;font-size:clamp(48px,8vw,82px);line-height:1.08;font-weight:500;margin-bottom:22px}
-h1 span{color:#b76c86;font-style:italic}
-.hero p{color:#765e67;line-height:1.9;font-size:15px;max-width:440px;margin-bottom:32px}
-.btn{display:inline-block;background:#39252e;color:white;padding:15px 28px;font-size:12px;letter-spacing:1.5px;transition:.3s}
-.btn:hover{background:#b76c86;transform:translateY(-3px)}
-.hero-note{position:absolute;right:12%;bottom:55px;font-family:'Playfair Display',serif;font-size:20px;color:#9f6578;font-style:italic;z-index:1}
-.section{padding:85px 8%;text-align:center}
-.kicker{font-size:10px;letter-spacing:4px;color:#b76c86;margin-bottom:13px}
-.section h2{font-family:'Playfair Display',serif;font-size:42px;font-weight:500;margin-bottom:14px}
-.sub{font-size:13px;color:#927d84;line-height:1.8;margin-bottom:42px}
-.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.category{background:#f8e9ed;padding:35px 15px;transition:.3s}
-.category:hover{transform:translateY(-7px);background:#f1d8e0}
-.category .symbol{font-size:32px;margin-bottom:15px}
-.category h3{font-family:'Playfair Display',serif;font-size:19px;font-weight:500}
-.products{background:#fff}
-.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:left}
-.product{background:#fffafa;border:1px solid #f2e4e8;overflow:hidden;transition:.35s}
-.product:hover{transform:translateY(-6px);box-shadow:0 15px 35px #6e344415}
-.product img{width:100%;height:260px;object-fit:cover;background:#f4e5e9}
-.product-info{padding:20px}
-.product-info small{color:#b16b83;letter-spacing:2px;font-size:9px}
-.product-info h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:500;margin:9px 0}
-.product-info p{font-size:12px;color:#8d777f;line-height:1.7;margin-bottom:15px}
-.order{display:inline-block;border-bottom:1px solid #b16b83;color:#9c5c73;font-size:11px;letter-spacing:1px;padding-bottom:4px}
-.about{background:#f8e9ed;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;text-align:left}
-.about h2{font-family:'Playfair Display',serif;font-size:44px;font-weight:500;margin-bottom:20px}
-.about p{color:#806c74;line-height:2;font-size:14px;margin-bottom:25px}
-.about-art{min-height:310px;background:linear-gradient(135deg,#e9c4d0,#fff5f5);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:65px;color:#a8667d;letter-spacing:8px}
-.contact{background:#39252e;color:white}
-.contact .kicker{color:#e4a9bc}
-.contact .sub{color:#e1cbd2}
-.socials{display:flex;justify-content:center;gap:15px;flex-wrap:wrap}
-.socials a{border:1px solid #9b7784;padding:13px 23px;font-size:11px;letter-spacing:1px;transition:.3s}
-.socials a:hover{background:#b76c86;border-color:#b76c86}
-footer{background:#281a21;color:#cdb9c1;text-align:center;padding:25px;font-size:11px;letter-spacing:1px}
-.reveal{animation:rise .9s ease both}
-@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
-@media(max-width:700px){
-header{padding:17px 5%}
-.logo{font-size:25px}
-nav{gap:12px;font-size:10px}
-.hero{min-height:520px;padding:65px 7%}
-.hero-note{right:8%;bottom:25px;font-size:16px}
-.section{padding:65px 6%}
-.section h2{font-size:34px}
-.categories{grid-template-columns:repeat(2,1fr);gap:12px}
-.category{padding:25px 10px}
-.product-grid{grid-template-columns:repeat(2,1fr);gap:12px}
-.product img{height:175px}
-.product-info{padding:13px}
-.product-info h3{font-size:18px}
-.about{grid-template-columns:1fr;gap:25px}
-.about-art{min-height:210px;font-size:48px}
-.about h2{font-size:36px}
+:root {
+  --teal: #123F43;
+  --deep: #0B292E;
+  --cream: #F5E9D5;
+  --offwhite: #FAF8F2;
+  --pink: #E8BFC8;
+  --brown: #9A7967;
 }
-@media(max-width:370px){nav{gap:7px;font-size:9px}.product-grid{grid-template-columns:1fr}}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: var(--offwhite);
+  color: var(--teal);
+  font-family: Georgia, serif;
+  overflow-x: hidden;
+}
+
+/* INTRO SCREEN */
+#intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background:
+    radial-gradient(ellipse at 20% 20%, #28585a 0%, transparent 45%),
+    radial-gradient(ellipse at 85% 80%, #17474b 0%, transparent 40%),
+    linear-gradient(135deg, #0B292E, #123F43);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  transition: opacity 1.2s ease, visibility 1.2s ease;
+}
+
+#intro.hide {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* NAIL ART BACKGROUND */
+.art {
+  position: absolute;
+  border: 1px solid #e8d8bd35;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.art.one {
+  width: 330px;
+  height: 520px;
+  left: -145px;
+  top: -120px;
+  transform: rotate(35deg);
+}
+
+.art.two {
+  width: 240px;
+  height: 390px;
+  right: -100px;
+  bottom: -110px;
+  transform: rotate(-30deg);
+}
+
+.art.three {
+  width: 170px;
+  height: 280px;
+  right: 8%;
+  top: 7%;
+  transform: rotate(40deg);
+  border-color: #e8bfc830;
+}
+
+.nail-outline {
+  position: absolute;
+  width: 47px;
+  height: 90px;
+  border: 1px solid #f5e9d55c;
+  border-radius: 50% 50% 42% 42%;
+  transform: rotate(35deg);
+  opacity: .55;
+}
+
+.nail-outline.a { top: 17%; left: 17%; }
+.nail-outline.b { bottom: 18%; right: 17%; transform: rotate(-35deg); }
+.nail-outline.c { top: 20%; right: 22%; width: 30px; height: 65px; }
+
+.art-line {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border: 1px solid #e8bfc845;
+  border-radius: 50%;
+  left: 12%;
+  bottom: 8%;
+}
+
+.art-line:after {
+  content: "";
+  position: absolute;
+  inset: 18px;
+  border: 1px solid #f5e9d540;
+  border-radius: 50%;
+}
+
+/* INTRO CONTENT */
+.intro-content {
+  position: relative;
+  z-index: 2;
+  padding: 30px;
+  animation: rise 1.6s ease both;
+}
+
+.logo {
+  font-size: clamp(58px, 14vw, 95px);
+  letter-spacing: 13px;
+  font-weight: normal;
+  color: var(--cream);
+  text-shadow: 0 5px 30px #00000035;
+  animation: logoFloat 3.5s ease-in-out infinite;
+}
+
+.logo span { color: #F4DDBB; }
+
+.intro-subtitle {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: #F5E9D5;
+  margin-top: 13px;
+}
+
+.intro-line {
+  width: 55px;
+  height: 1px;
+  background: #E8BFC8;
+  margin: 28px auto;
+}
+
+.shop-btn {
+  display: inline-block;
+  color: var(--deep);
+  background: var(--cream);
+  text-decoration: none;
+  padding: 15px 38px;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  letter-spacing: 4px;
+  border: 1px solid var(--cream);
+  transition: .4s;
+  cursor: pointer;
+}
+
+.shop-btn:hover {
+  background: transparent;
+  color: var(--cream);
+  transform: translateY(-4px);
+}
+
+@keyframes logoFloat {
+  0%,100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(-1deg); }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(35px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* MAIN WEBSITE */
+#website {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 1.2s ease;
+}
+
+#website.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+header {
+  text-align: center;
+  padding: 32px 15px 25px;
+}
+
+.header-logo {
+  font-size: 39px;
+  letter-spacing: 9px;
+  color: var(--teal);
+}
+
+.header-logo span { color: var(--brown); }
+
+.header-subtitle {
+  font: 10px Arial, sans-serif;
+  letter-spacing: 4px;
+  margin-top: 9px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 17px 10px;
+  border-top: 1px solid #123f4325;
+  border-bottom: 1px solid #123f4325;
+}
+
+nav a {
+  color: var(--teal);
+  text-decoration: none;
+  font: 10px Arial, sans-serif;
+  letter-spacing: 2px;
+}
+
+/* HOMEPAGE */
+.hero {
+  min-height: 500px;
+  background:
+    linear-gradient(90deg, #0b292edb, #123f4366),
+    url("https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=1600&q=85");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-content {
+  color: var(--cream);
+  max-width: 570px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 7vw, 62px);
+  font-weight: normal;
+  margin-bottom: 17px;
+}
+
+.hero p {
+  font: 13px Arial, sans-serif;
+  line-height: 2;
+  letter-spacing: 1px;
+}
+
+.hero .shop-btn {
+  margin-top: 28px;
+}
+
+/* FLOWERS ONLY INSIDE HOMEPAGE */
+.flower {
+  position: absolute;
+  font-size: 34px;
+  opacity: .8;
+  animation: flowerFloat 5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.flower.f1 { top: 25px; right: 35px; }
+.flower.f2 { bottom: 25px; left: 35px; animation-delay: 1.5s; }
+.flower.f3 { top: 40%; left: 7%; font-size: 23px; animation-delay: 2s; }
+
+@keyframes flowerFloat {
+  0%,100% { transform: translateY(0) rotate(-8deg); }
+  50% { transform: translateY(-13px) rotate(10deg); }
+}
+
+section {
+  padding: 75px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 34px;
+  font-weight: normal;
+  margin-bottom: 13px;
+}
+
+.section-text {
+  font: 12px Arial, sans-serif;
+  letter-spacing: 1px;
+  margin-bottom: 35px;
+  line-height: 1.8;
+}
+
+.collections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.collection {
+  background: #EADDE0;
+  padding: 50px 12px;
+  color: var(--teal);
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+.collection:nth-child(2) { background: #E8E8DF; }
+.collection:nth-child(3) { background: #E9D5C6; }
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 22px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.product {
+  background: white;
+  padding-bottom: 20px;
+}
+
+.product img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.product h3 {
+  font-size: 17px;
+  font-weight: normal;
+  margin: 18px 5px 8px;
+}
+
+.product p {
+  font: 11px Arial, sans-serif;
+  color: var(--brown);
+}
+
+.about {
+  background: #E9EDE7;
+}
+
+.about p {
+  max-width: 620px;
+  margin: auto;
+  font: 13px Arial, sans-serif;
+  line-height: 2.1;
+}
+
+.contact {
+  background: var(--teal);
+  color: var(--cream);
+}
+
+.contact a {
+  display: inline-block;
+  color: var(--teal);
+  background: var(--cream);
+  padding: 14px 27px;
+  margin-top: 24px;
+  text-decoration: none;
+  font: 10px Arial, sans-serif;
+  letter-spacing: 3px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: var(--offwhite);
+  font: 10px Arial, sans-serif;
+  letter-spacing: 3px;
+}
+
+@media(max-width: 600px) {
+  nav { gap: 16px; }
+  .hero { min-height: 410px; }
+  section { padding: 55px 16px; }
+}
 </style>
 </head>
 
 <body>
-<div class="announcement">WELCOME TO FAUSE · BEAUTY IN EVERY DETAIL</div>
+
+<!-- LUXURY INTRO -->
+<div id="intro">
+  <div class="art one"></div>
+  <div class="art two"></div>
+  <div class="art three"></div>
+  <div class="art-line"></div>
+  <div class="nail-outline a"></div>
+  <div class="nail-outline b"></div>
+  <div class="nail-outline c"></div>
+
+  <div class="intro-content">
+    <h1 class="logo"><span>F</span>AUSE</h1>
+    <p class="intro-subtitle">NAIL & BEAUTY SUPPLIES</p>
+    <div class="intro-line"></div>
+    <button class="shop-btn" onclick="enterShop()">SHOP NOW</button>
+  </div>
+</div>
+
+<!-- MAIN STORE -->
+<div id="website">
 
 <header>
-<a href="#" class="logo">FAUSE</a>
-<nav>
-<a href="#home">HOME</a>
-<a href="#shop">SHOP</a>
-<a href="#about">ABOUT</a>
-<a href="#contact">CONTACT</a>
-</nav>
+  <h1 class="header-logo"><span>F</span>AUSE</h1>
+  <p class="header-subtitle">NAIL & BEAUTY SUPPLIES</p>
 </header>
 
-<section class="hero" id="home">
-<div class="hero-content">
-<div class="eyebrow">THE ART OF BEAUTIFUL NAILS</div>
-<h1>Beauty at<br>your <span>fingertips.</span></h1>
-<p>Discover beautiful nail essentials, premium supplies and creative tools to bring your nail art dreams to life.</p>
-<a class="btn" href="#shop">EXPLORE COLLECTION</a>
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#collections">COLLECTIONS</a>
+  <a href="#products">PRODUCTS</a>
+  <a href="#about">ABOUT</a>
+  <a href="#contact">CONTACT</a>
+</nav>
+
+<div class="hero" id="home">
+  <span class="flower f1">🌸</span>
+  <span class="flower f2">🌼</span>
+  <span class="flower f3">🌸</span>
+
+  <div class="hero-content">
+    <h1>Elegance at Your Fingertips</h1>
+    <p>A little art. A little beauty. A whole lot of FAUSE.</p>
+    <a class="shop-btn" href="#products">EXPLORE NOW</a>
+  </div>
 </div>
-<div class="hero-note">Your beauty, our passion.</div>
+
+<section id="collections">
+  <h2 class="section-title">The Collections</h2>
+  <p class="section-text">Curated essentials for your beauty rituals.</p>
+
+  <div class="collections">
+    <div class="collection">NAIL ART</div>
+    <div class="collection">NAIL CARE</div>
+    <div class="collection">BEAUTY TOOLS</div>
+  </div>
 </section>
 
-<section class="section">
-<div class="kicker">DISCOVER FAUSE</div>
-<h2>Everything for your nails</h2>
-<p class="sub">The little details make all the difference.</p>
-<div class="categories">
-<div class="category"><div class="symbol">✧</div><h3>Nail Essentials</h3></div>
-<div class="category"><div class="symbol">♡</div><h3>Nail Art</h3></div>
-<div class="category"><div class="symbol">✿</div><h3>Gel & Polish</h3></div>
-<div class="category"><div class="symbol">✧</div><h3>Nail Tools</h3></div>
-</div>
+<section id="products">
+  <h2 class="section-title">Our Products</h2>
+  <p class="section-text">Discover your next favourite.</p>
+
+  <div class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=700&q=80" alt="Nail products">
+      <h3>Nail Essentials</h3>
+      <p>Explore the collection</p>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?auto=format&fit=crop&w=700&q=80" alt="Nail art">
+      <h3>Nail Art</h3>
+      <p>Explore the collection</p>
+    </div>
+
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=700&q=80" alt="Beauty tools">
+      <h3>Beauty Supplies</h3>
+      <p>Explore the collection</p>
+    </div>
+  </div>
 </section>
 
-<section class="section products" id="shop">
-<div class="kicker">OUR COLLECTION</div>
-<h2>Shop the essentials</h2>
-<p class="sub">Find your next favourite nail essential.</p>
-
-<div class="product-grid">
-<div class="product">
-<img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=700" alt="Nail polish">
-<div class="product-info"><small>FAUSE COLLECTION</small><h3>Nail Polish</h3><p>Beautiful shades for every style.</p><a class="order" href="#contact">ENQUIRE NOW ↗</a></div>
-</div>
-<div class="product">
-<img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=700" alt="Nail art">
-<div class="product-info"><small>FAUSE COLLECTION</small><h3>Nail Art</h3><p>Creative details for stunning nails.</p><a class="order" href="#contact">ENQUIRE NOW ↗</a></div>
-</div>
-<div class="product">
-<img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=700" alt="Nail care">
-<div class="product-info"><small>FAUSE COLLECTION</small><h3>Nail Care</h3><p>Essentials for your nail routine.</p><a class="order" href="#contact">ENQUIRE NOW ↗</a></div>
-</div>
-</div>
+<section class="about" id="about">
+  <h2 class="section-title">The World of FAUSE</h2>
+  <p>
+    Beauty lives in the details. FAUSE brings together nail
+    essentials and beauty supplies for those who love creativity,
+    elegance and expressing their own style.
+  </p>
 </section>
 
-<section class="section about" id="about">
-<div class="about-art">FAUSE</div>
-<div>
-<div class="kicker">OUR STORY</div>
-<h2>Your beauty, our passion.</h2>
-<p>Welcome to FAUSE, your destination for nail supplies and nail art essentials. We believe every detail matters and every nail deserves a little creativity.</p>
-<p>Explore our collection and discover your next beauty favourite.</p>
-<a class="btn" href="#contact">GET IN TOUCH</a>
-</div>
+<section class="contact" id="contact">
+  <h2 class="section-title">Let's Connect</h2>
+  <p>For orders and enquiries, get in touch with us.</p>
+  <a href="https://wa.me/923XXXXXXXXX">WHATSAPP US</a>
 </section>
 
-<section class="section contact" id="contact">
-<div class="kicker">LET'S CONNECT</div>
-<h2>We'd love to hear from you.</h2>
-<p class="sub">Questions about products or want to place an order? Get in touch.</p>
-<div class="socials">
-<a href="https://wa.me/923XXXXXXXXX">WHATSAPP</a>
-<a href="https://instagram.com/">INSTAGRAM</a>
-<a href="https://tiktok.com/">TIKTOK</a>
-</div>
-</section>
+<footer>
+  © 2026 FAUSE · NAIL & BEAUTY SUPPLIES
+</footer>
 
-<footer>© 2026 FAUSE · YOUR BEAUTY, OUR PASSION.</footer>
+</div>
+
+<script>
+function enterShop() {
+  document.getElementById("intro").classList.add("hide");
+  document.getElementById("website").classList.add("show");
+  document.body.style.overflow = "auto";
+}
+</script>
+
 </body>
 </html>
