@@ -47,7 +47,6 @@ body {
   visibility: hidden;
 }
 
-/* NAIL ART BACKGROUND */
 .art {
   position: absolute;
   border: 1px solid #e8d8bd35;
@@ -112,7 +111,6 @@ body {
   border-radius: 50%;
 }
 
-/* INTRO CONTENT */
 .intro-content {
   position: relative;
   z-index: 2;
@@ -262,7 +260,6 @@ nav a {
   margin-top: 28px;
 }
 
-/* FLOWERS ONLY INSIDE HOMEPAGE */
 .flower {
   position: absolute;
   font-size: 34px;
@@ -372,6 +369,31 @@ section {
   text-decoration: none;
   font: 10px Arial, sans-serif;
   letter-spacing: 3px;
+}
+
+/* SOCIAL MEDIA BUTTONS */
+.social-links {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.social-links a {
+  display: inline-block;
+  color: var(--cream);
+  border: 1px solid var(--cream);
+  padding: 13px 20px;
+  text-decoration: none;
+  font: 10px Arial, sans-serif;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.social-links a:hover {
+  background: var(--cream);
+  color: var(--teal);
 }
 
 footer {
@@ -486,7 +508,13 @@ footer {
 <section class="contact" id="contact">
   <h2 class="section-title">Let's Connect</h2>
   <p>For orders and enquiries, get in touch with us.</p>
-  <a href="https://wa.me/923XXXXXXXXX">WHATSAPP US</a>
+
+  <a href="https://wa.me/923165492524?text=Hi%20FAUSE%2C%20I%20want%20to%20place%20an%20order.">WHATSAPP US</a>
+
+  <div class="social-links">
+    <a href="https://www.instagram.com/fause.fu/" target="_blank" rel="noopener">INSTAGRAM</a>
+    <a href="https://www.tiktok.com/@fause.zz" target="_blank" rel="noopener">TIKTOK</a>
+  </div>
 </section>
 
 <footer>
